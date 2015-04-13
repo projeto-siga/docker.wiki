@@ -38,4 +38,3 @@ senha: admin
 
 ### Diagramas
 
-https://drive.google.com/folderview?id=0B_WTuFAmL6ZEdHNlMTVlN09Qb2M&usp=sharing&tid=0B_WTuFAmL6ZEcjFqOHpRamJRMGc
