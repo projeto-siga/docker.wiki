@@ -16,7 +16,7 @@
   * docker\src\main\resources\ctxs\jboss\deploy
 4.	Faça o build do projeto-siga/docker
   * mvn clean package
-5.	O resultado são dois arquivos .tar na pasta target
+5. O resultado é a presença de dois arquivos .tar na pasta target
   * apache.tar (arquivo para montar o apache web server)
   * jboss.tar (arquivo para montar o jboss aplication server)
 
