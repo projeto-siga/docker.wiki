@@ -11,7 +11,7 @@
 1. Faça checkout na versão desejada
   * Exemplo: git checkout 3.15.0.17
 2. Faça o build do projeto-siga/siga
-  * mvn clean package
+  * mvn clean install
 3. Copie os arquivos target/*.war gerados no passo anterior e copie-os para a pasta deploy do projeto-siga/docker
   * docker\src\main\resources\ctxs\jboss\deploy
 4.	Faça o build do projeto-siga/docker
