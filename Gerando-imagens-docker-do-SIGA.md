@@ -33,6 +33,6 @@
 2. Atualize a tag latest
   * docker images
   * localize o id da imagem (ex: e8fdaf286453)
-  * docker tag e8fdaf286453 latest
+  * docker tag e8fdaf286453 siga/app.server:latest
 3. Faça o push da imagem latest também
  * docker push siga/app.server:latest
