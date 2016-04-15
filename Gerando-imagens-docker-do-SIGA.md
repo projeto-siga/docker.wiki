@@ -1,4 +1,13 @@
-# Preparando os repositórios
+# Passo 1: Preparando arquivos .tar para imagens
+
+## Usando o maven
+1. Clone o repositório
+  * git clone https://github.com/projeto-siga/docker.git
+2. Execute o maven
+  * mvn scm:bootstrap && mvn clean package -P build-siga -Dmaven.test.skip -Dsiga.versao=5.0.1.10
+
+## Sem usar o maven (manualmente)
+A. Preparando os repositórios
 
 1. Faça clone do projeto-siga/siga
   * git clone https://github.com/projeto-siga/siga.git
@@ -7,7 +16,7 @@
 3.	Copie a pasta apps e libs para o repositório do projeto-siga/docker
   * Os arquivos estão em https://drive.google.com/folderview?id=0B_WTuFAmL6ZEVFNZaFIwajh5djg&usp=sharing
 
-# Criando os arquivos de imagem
+B. Criando os arquivos de imagem
 1. Faça checkout na versão desejada
   * Exemplo: git checkout 3.15.0.17
 2. Faça o build do projeto-siga/siga
@@ -20,14 +29,14 @@
   * apache.tar (arquivo para montar o apache web server)
   * jboss.tar (arquivo para montar o jboss aplication server)
 
-# Criando as imagens
+# Passo 2: Criando as imagens
 1. Copie os arquivos .tar para o servidor que tem o docker rodando
 2. Gere a imagem do siga
   * docker build --rm=true -t siga/app.server:3.15.0.17  - < jboss.tar
 3.	Se necessário, gere a imagem do apache
   * docker build --rm=true -t siga/web.server - < apache.tar
 
-# Enviando as imagens para o repositório da internet
+# Passo 3: Enviando as imagens para o repositório da internet
 1. Faça o push da imagem para o repositório do docker
   * docker push siga/app.server:3.15.0.17
 2. Atualize a tag latest
