@@ -4,7 +4,8 @@
 1. Clone o repositório
   * git clone https://github.com/projeto-siga/docker.git
 2. Execute o maven
-  * mvn scm:bootstrap && mvn clean package -P build-siga -Dmaven.test.skip -Dsiga.versao=5.0.1.10
+  * mvn scm:checkout 
+  * mvn clean package -P build-siga -Dmaven.test.skip -Dsiga.versao=5.0.1.10
 
 ## Sem usar o maven (manualmente)
 A. Preparando os repositórios
