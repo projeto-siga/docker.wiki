@@ -26,16 +26,19 @@ B. Criando os arquivos de imagem
   * docker\src\main\resources\ctxs\jboss\deploy
 4.	Faça o build do projeto-siga/docker
   * mvn clean package
-5. O resultado é a presença de dois arquivos .tar na pasta target
+5. O resultado é a presença dos arquivos .tar na pasta target
   * apache.tar (arquivo para montar o apache web server)
   * jboss.tar (arquivo para montar o jboss aplication server)
+  * bluc.tar (arquivo para montar o blue crystal server)
 
 # Passo 2: Criando as imagens
 1. Copie os arquivos .tar para o servidor que tem o docker rodando
 2. Gere a imagem do siga
   * docker build --rm=true -t siga/app.server:3.15.0.17  - < jboss.tar
-3.	Se necessário, gere a imagem do apache
+3. Gere a imagem do apache
   * docker build --rm=true -t siga/web.server - < apache.tar
+4. Gere a imagem do bluc
+  * docker build --rm=true -t siga/bluc.server - < bluc.tar
 
 # Passo 3: Enviando as imagens para o repositório da internet
 1. Faça o push da imagem para o repositório do docker
@@ -46,3 +49,4 @@ B. Criando os arquivos de imagem
   * docker tag e8fdaf286453 siga/app.server:latest
 3. Faça o push da imagem latest também
  * docker push siga/app.server:latest
+4. Repita o push para os outros servidores
