@@ -14,11 +14,13 @@ A. Preparando os repositórios
   * git clone https://github.com/projeto-siga/siga.git
 2.	Clone do projeto-siga/docker
   * git clone https://github.com/projeto-siga/docker.git
-3.	Copie a pasta apps e libs para o repositório do projeto-siga/docker
+3.	Copie a pasta apps e libs do arquivo abaixo para o diretório src\main\resources\ctxs\jboss do projeto-siga/docker
   * Os arquivos estão em https://drive.google.com/folderview?id=0B_WTuFAmL6ZEVFNZaFIwajh5djg&usp=sharing
 
+
 B. Criando os arquivos de imagem
-1. Faça checkout na versão desejada
+
+1. Faça checkout na versão desejada (no repositório siga)
   * Exemplo: git checkout 3.15.0.17
 2. Faça o build do projeto-siga/siga
   * mvn clean install -Dsiga.versao=numero_da_versao
