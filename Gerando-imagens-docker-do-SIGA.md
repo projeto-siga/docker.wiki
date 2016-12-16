@@ -1,6 +1,6 @@
 # Passo 1: Preparando arquivos .tar para imagens
 
-## Usando o maven
+## Usando o maven (o processo manual é mais rápido se você já possui o repositório do projeto-siga na sua máquina)
 1. Clone o repositório
   * git clone https://github.com/projeto-siga/docker.git
 2. Execute o maven
