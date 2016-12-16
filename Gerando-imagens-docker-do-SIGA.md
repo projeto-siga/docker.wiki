@@ -43,7 +43,7 @@ B. Criando os arquivos de imagem
   * docker build --rm=true -t siga/bluc.server - < bluc.tar
 
 # Passo 3: Enviando as imagens para o repositório da internet
-1. Faça o push da imagem para o repositório do docker
+1. Faça o push da imagem para o repositório do docker (a partir do terminal do servidor que tem o docker em execução)
   * docker push siga/app.server:3.15.0.17
 2. Atualize a tag latest
   * docker images
