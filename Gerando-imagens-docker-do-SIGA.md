@@ -42,6 +42,9 @@ B. Criando os arquivos de imagem
 4. Gere a imagem do bluc
   * docker build --rm=true -t siga/bluc.server - < bluc.tar
 
+Obs.: Se ao executar o comando docker build descrito acima,  ocorrer o erro "_unable to prepare context: unable to extract stdin to temporary context directory: lchown /tmp/docker-build-context-597406853/apps: operation not permitted_", execute-o com o privilégio de super usuário, fazendo `sudo docker build --rm=true -t siga/bluc.server - < bluc.tar`, por exemplo.
+
+
 # Passo 3: Enviando as imagens para o repositório da internet
 1. Faça o push da imagem para o repositório do docker (a partir do terminal do servidor que tem o docker em execução)
   * docker push siga/app.server:3.15.0.17
