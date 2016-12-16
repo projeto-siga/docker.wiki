@@ -35,7 +35,7 @@ B. Criando os arquivos de imagem
 
 # Passo 2: Criando as imagens
 1. Copie os arquivos .tar para o servidor que tem o docker rodando
-2. Gere a imagem do siga
+2. Gere a imagem do siga (a partir do terminal do servidor que tem o docker em execução)
   * docker build --rm=true -t siga/app.server:3.15.0.17  - < jboss.tar
 3. Gere a imagem do apache
   * docker build --rm=true -t siga/web.server - < apache.tar
