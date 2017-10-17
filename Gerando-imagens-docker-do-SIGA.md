@@ -14,7 +14,7 @@ A. Preparando os repositórios
   * git clone https://github.com/projeto-siga/siga.git
 2.	Clone do projeto-siga/docker
   * git clone https://github.com/projeto-siga/docker.git
-3.	Copie a pasta apps e libs do arquivo abaixo para o diretório src\main\resources\ctxs\jboss do projeto-siga/docker
+3. (verificar se ainda é necessário)	Copie a pasta apps e libs do arquivo abaixo para o diretório src\main\resources\ctxs\jboss do projeto-siga/docker
   * Os arquivos estão em https://drive.google.com/folderview?id=0B_WTuFAmL6ZEVFNZaFIwajh5djg&usp=sharing
 
 
