@@ -38,9 +38,9 @@ B. Criando os arquivos de imagem
 2. Gere a imagem do siga (a partir do terminal do servidor que tem o docker em execução)
   * docker build --rm=true -t siga/app.server:3.15.0.17  - < jboss.tar
 3. Gere a imagem do apache
-  * docker build --rm=true -t siga/web.server - < apache.tar
+  * docker build --rm=true -t siga/web.server:3.15.0.17 - < apache.tar
 4. Gere a imagem do bluc
-  * docker build --rm=true -t siga/bluc.server - < bluc.tar
+  * docker build --rm=true -t siga/bluc.server:3.15.0.17 - < bluc.tar
 
 Obs.: Se ao executar o comando `docker build` descrito acima,  ocorrer o erro "_unable to prepare context: unable to extract stdin to temporary context directory: lchown /tmp/docker-build-context-597406853/apps: operation not permitted_", execute-o com o privilégio de super usuário, fazendo `sudo docker build --rm=true -t siga/bluc.server - < bluc.tar`, por exemplo.
 
