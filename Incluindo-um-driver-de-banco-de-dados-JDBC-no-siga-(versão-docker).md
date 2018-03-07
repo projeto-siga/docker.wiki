@@ -3,16 +3,12 @@ Para incluir um driver de banco de dados JDBC siga os seguintes passos:
 1. Inclua o arquivo de driver e o arquivo module.xml no diretório de módulos do jboss
 2. Inclua o driver no standalone.xml
 
-`
-                <drivers>
+`                <drivers>
 
                 <driver name="mysql" module="com.mysql">
                         <driver-class>com.mysql.jdbc.Driver</driver-class>
                 </driver>
-                </drivers>
-
-
-` 
+                </drivers>` 
 
 
 3. Inclua o datasource no standalone.xml
