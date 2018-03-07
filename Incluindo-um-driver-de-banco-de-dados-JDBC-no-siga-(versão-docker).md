@@ -5,7 +5,7 @@ Para incluir um driver de banco de dados JDBC siga os seguintes passos:
 
 `
                 <drivers>
-...
+
                 <driver name="mysql" module="com.mysql">
                         <driver-class>com.mysql.jdbc.Driver</driver-class>
                 </driver>
@@ -20,7 +20,7 @@ Para incluir um driver de banco de dados JDBC siga os seguintes passos:
 `
             <datasources>
 
-...
+
 
                 <datasource jta="true" jndi-name="java:jboss/datasources/NomeDoDataSource" pool-name="NomeDoDataSource" enabled="true" use-ccm="false">
                     <connection-url>jdbc:mysql://servidor:3306/bd?useSSL=false</connection-url>
@@ -37,7 +37,7 @@ Para incluir um driver de banco de dados JDBC siga os seguintes passos:
                         <share-prepared-statements>false</share-prepared-statements>
                     </statement>
                 </datasource>
-...
+
 </datasources>
 
 `
