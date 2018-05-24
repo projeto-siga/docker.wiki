@@ -35,6 +35,11 @@ ssh root@servidor -p 49160
 
 senha: admin
 
+### Conectar ao Console de Gerenciamento do jboss:  
+url: http://servidor:9990
+usuario: sigadoc
+senha: sigadoc@123
+
 
 ### Diagramas
 
