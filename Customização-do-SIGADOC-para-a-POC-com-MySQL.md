@@ -1,5 +1,3 @@
-# Customizando a POC com o Sigadoc MySQL!
-
 Neste WIKI, o objetivo é detalhar os passos das configurações que possam ser necessárias para dar carga na base de dados, criar modelos configurar tipo, enfim as mais diversas configurações que são usuais. 
 
 Este documento foi produzido em **06/04/2020**.
