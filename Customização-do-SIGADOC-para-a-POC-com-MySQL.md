@@ -35,6 +35,8 @@ Lembre-se que é possível executar quantas vezes quiser pois os dados são anal
 ## Permissão para o Orgão Criado
 Após a inclusão do registro diretamente no banco de dados é possível, que em virtude do cache, os dados ainda não reflitam na aplicação, com isso entre na console do JBOSS através da url: http://[endereço IP ou nome no DNS]:9990/console/index.html, siga os passo:
 
+Caso solicite a senha na console, o usuário é **admin** e a senha é **Admin.123**
+
 - Em DEPLOYMENTS,
 - Clique em siga.war
 - No lado direito do dashboard irá aparecer uma série de informações à respeito dele
