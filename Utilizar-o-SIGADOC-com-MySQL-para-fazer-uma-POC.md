@@ -371,3 +371,5 @@ docker rm app.server web.server
 Este comando irá remover os containers da "memória"
 
 Feito isso execute novamente o arquivo siga-mysql-start.sh e irá subir novamente os container app.server e web.server sem perder os dados do mysql.
+
+Para mais informações de customizações do sistema, tem este [WIKI](https://github.com/projeto-siga/docker/wiki/Customiza%C3%A7%C3%A3o-do-SIGADOC-para-a-POC-com-MySQL)
