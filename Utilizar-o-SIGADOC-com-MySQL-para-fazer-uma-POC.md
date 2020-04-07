@@ -1,6 +1,6 @@
 # Fazendo uma POC com o Sigadoc MySQL!
 
-**Data da Criação/Alteração deste Documento:**  06/04/2020 **branch:**  nato_jflow
+**Data da Criação/Alteração deste Documento:**  31/03/2020 **branch:**  nato_jflow
 
 O objetivo deste documento é servir como um passo a passo para todos que quiserem ver como funciona e não precisar ter o trabalho de ficar buscando em outras fontes como fazer, este WIKI é focado na infra estrutura para criar um ambiente operacional.
 
@@ -357,3 +357,17 @@ Ao criar um documento e assinar, na parte inferior do documento irá aparecer um
 <property name="siga.ex.enderecoAutenticidadeDocs" value="http://localhost:8080/sigaex/app/public/app/autenticar"/>
 ```
 Altere o **localhost:8080** pelo endereço IP ou DNS do seu servidor.
+
+### Algumas dicas
+Como muitas vezes precisamos mexer apenas no arquivo standalone.xml, o que é preciso fazer para somente para e subir alguns containers.
+No caso do SIGADOC é possível fazer isso:
+```
+docker stop app.server web.server
+```
+Este comando irá para os container de aplicação e o web
+```
+docker rm app.server web.server
+```
+Este comando irá remover os containers da "memória"
+
+Feito isso execute novamente o arquivo siga-mysql-start.sh e irá subir novamente os container app.server e web.server sem perder os dados do mysql.
