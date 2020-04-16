@@ -292,10 +292,33 @@ Deve alterar:
 -   mysql.server - nome do servidor/IP do seu MySQL
 -   password - senha do usuário root (do MySQL)
 
+Baixe o arquivo flyway.sigawf.properties
+
+```
+cd /sigadoc/siga_conf
+sudo curl -O https://raw.githubusercontent.com/projeto-siga/docker/mysql/src/main/resources/ctxs/jboss72.mysql/conf/flyway/flyway.sigawf.properties
+```
+
+Este arquivo contém os seguintes dados:
+
+```
+flyway.url=jdbc:mysql://mysql.server:3306/information_schema?useSSL=false&characterEncoding=UTF-8&useUnicode=true
+flyway.user=root
+flyway.password=siga
+flyway.schemas=sigawf
+flyway.sqlMigrationPrefix=SIGAWF_UTF8_V
+flyway.placeholderPrefix=flyway${
+```
+
+Deve alterar:
+
+-   mysql.server - nome do servidor/IP do seu MySQL
+-   password - senha do usuário root (do MySQL)
+
 Para que o arquivo standalone.xml que você alterou passe a funcionar são necessários algumas alterações no arquivo siga-mysql-start.sh, conforme segue:
 
 ```
-docker run -d --name app.server -h app.server -m=2g --dns=seu.dns --dns-search=seu.dominio --link email.server:email.server --link db.server:db.server --link bluc.server:bluc.server --link viz.server:viz.server -e init_db=on -e db_server_name=nome_servidor_mysql -e db_server_check_user=nome_usuario_mysql -e db_server_check_pass=senha_do_usuario_mysql -e db_server_check_url=jdbc:mysql://nome_do_servidor_mysql:3306 -e flyway_run=auto -p 50000:8080 -p 9990:9990 -v /sigadoc/siga_conf/flyway.siga.properties:/siga/flyway-3.0/conf/flyway.siga.properties -v /sigadoc/siga_conf/flyway.corporativo.properties:/siga/flyway-3.0/conf/flyway.corporativo.properties -v /sigadoc/siga_conf/standalone.xml:/home/jboss/jboss-eap-7.2/standalone/configuration/standalone.xml -t -i --rm siga/app.server
+docker run -d --name app.server -h app.server -m=2g --dns=seu.dns --dns-search=seu.dominio --link email.server:email.server --link db.server:db.server --link bluc.server:bluc.server --link viz.server:viz.server -e init_db=on -e db_server_name=nome_servidor_mysql -e db_server_check_user=nome_usuario_mysql -e db_server_check_pass=senha_do_usuario_mysql -e db_server_check_url=jdbc:mysql://nome_do_servidor_mysql:3306 -e flyway_run=auto -p 50000:8080 -p 9990:9990 -v /sigadoc/siga_conf/flyway.siga.properties:/siga/flyway-3.0/conf/flyway.siga.properties -v /sigadoc/siga_conf/flyway.sigawf.properties:/siga/flyway-3.0/conf/flyway.sigawf.properties -v /sigadoc/siga_conf/flyway.corporativo.properties:/siga/flyway-3.0/conf/flyway.corporativo.properties -v /sigadoc/siga_conf/standalone.xml:/home/jboss/jboss-eap-7.2/standalone/configuration/standalone.xml -t -i --rm siga/app.server
 ```
 
 (*) Uma vez que já tenha executado a primeira vez altere o parâmetro init_db=on para init_db=off, se você mantiver on, toda vez que subir o container a base será removida.
