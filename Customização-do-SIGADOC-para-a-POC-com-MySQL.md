@@ -226,3 +226,13 @@ Caso não esteja na Mesa Virtual, clique em: SIGA > Módulos > Documentos
 
 ### Outros Documentos
 A descrição da criação de um modelo é válido para as outras espécies documentais e modelos que forem criados conforme a necessidade de cada órgão, lembre-se sempre que existe uma linha tênue entre a quantidade de espécies documentais e modelos e o olho do usuário, se você exagerar ele sempre escolherá o mais fácil para ele, se tiver muito pouco o usuário irá reclamar que tem muito campo sem utilidade.
+
+### Permitindo incluir a descrição nos Documentos/Processos
+
+Para isto basta em Mesa Virtual ou no módulo Documentos:
+- Clicar em Ferramentas > Editar Configurações
+- Clicar em Incluir Configurações
+- Em tipo de configuração escolher: Editar descrição
+- Em situação: pode
+- Em órgão: escolha o orgão que deseja ou deixar em branco para todos
+- Clicar em ok
