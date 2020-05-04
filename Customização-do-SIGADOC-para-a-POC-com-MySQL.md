@@ -1,6 +1,6 @@
 Neste WIKI, o objetivo é detalhar os passos das configurações que possam ser necessárias para dar carga na base de dados, criar modelos configurar tipo, enfim as mais diversas configurações que são usuais. 
 
-Este documento foi produzido em **06/04/2020**.
+Este documento foi alterado em **04/05/2020**.
 
 Este WIKI foca apenas em detalhes mais incomuns ou diferentes para usar o sistema, focando em configurações que geram dúvidas ou são complexas de serem resolvidas.
 
@@ -57,6 +57,26 @@ Após incluir o orgão acima, é necessário que você configure as permissões 
 (**) O usuário ZZ99999 é um **superadmin** vamos dizer assim, ele tem permissão para fazer praticamente tudo, recomendo fortemente criar as permissões similares para um usuário do orgão.
 
 Ao pensar em permissões é uma boa prática, montar e discutir com as pessoas as permissões, grupos de usuário antes de começar a criar as permissões no sistema.
+## Limpando o Marcador
+
+O Marcador tem itens como Retenção de INSS e Idoso, é possível removê-los para isso deve entrar no banco de dados.
+
+```
+mysql -u root -h 127.0.0.1 -p corporativo
+```
+
+Digite a senha, que por padrão é siga e faça a inserção conforme link acima, atente-se sempre se está em caixa baixa, pois o banco pode estar com case sensitive ativo.
+
+Para remover o Retenção de INSS do marcador
+```
+delete from corporativo.cp_marcador where id_marcador = 1002;
+```
+
+Para remover o Idoso do marcador
+```
+delete from corporativo.cp_marcador where id_marcador = 1001;
+```
+
 ## Documentos não eletrônicos
 Por padrão o sistema somente utiliza documento eletrônico, isto nada mais é que uma configuração, então caso queira siga os passos:
 
