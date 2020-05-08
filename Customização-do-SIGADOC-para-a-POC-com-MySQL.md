@@ -57,6 +57,10 @@ Após incluir o orgão acima, é necessário que você configure as permissões 
 (**) O usuário ZZ99999 é um **superadmin** vamos dizer assim, ele tem permissão para fazer praticamente tudo, recomendo fortemente criar as permissões similares para um usuário do orgão.
 
 Ao pensar em permissões é uma boa prática, montar e discutir com as pessoas as permissões, grupos de usuário antes de começar a criar as permissões no sistema.
+## Padrão do Acesso aos documentos
+
+Por padrão o acesso aos documentos são públicos, porém caso o órgão queira é possível mudar para Limitado ao Órgão, para isso no arquivo standalone.xml a variável de ambiente <property name="siga.doc.acesso.limitado" value="false"/>, substituir o false por true.
+
 ## Limpando o Marcador
 
 O Marcador tem itens como Retenção de INSS e Idoso, é possível removê-los para isso deve entrar no banco de dados.
