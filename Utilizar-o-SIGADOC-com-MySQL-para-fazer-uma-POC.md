@@ -147,7 +147,42 @@ Em seguida:
 sudo restorecon -R -v /sigadoc/siga_conf
 ```
 
-## Carregar Arquivo de Inicialização do SIGADOC
+## Métodos de execução do docker
+
+Para executar o docker existem 2 maneiras criadas:
+
+1. Com o Docker Compose
+2. Com um script para executar container a container
+
+As 2 formas são operacionais, porém o docker compose é a forma mais atualizada, nos tópicos abaixo tem as 2 formas escolha a que achar melhor.
+
+## Utilizando o Docker Compose
+Caso prefira utilizar o docker-compose instale o docker compose na máquina:
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.23.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
+
+Certifique se a versão é o release atual em [Release docker compose](https://github.com/docker/compose/releases).
+
+Atribua direito de execução do arquivo docker-compose, da seguinte forma:
+
+```
+sudo chmod +x /usr/local/bin/docker-compose
+```
+
+Para verificar se está funcionando, teste com o comando a seguir:
+```
+docker-compose --version
+```
+
+No diretório do sigadoc criado, baixe o docker-compose.yml
+```
+sudo curl -O https://raw.githubusercontent.com/projeto-siga/docker/mysql/src/main/resources/scripts/docker-compose.yml
+```
+
+Verifique o arquivo e configure o que for preciso para rodar.
+
+## Utilizando o arquivo de Inicialização do SIGADOC
 
 Baixe o arquivo de carga dos containers do DOCKER, para isso vá no diretório sigadoc
 
