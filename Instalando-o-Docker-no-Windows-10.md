@@ -1,6 +1,3 @@
-
-# Instalando Docker no Windows
-
 **Data da Criação/Alteração deste Documento:**  12/05/2020
 
 O objetivo deste documento é servir como uma base para quem quiser utilizar o DOCKER no Windows utilizando o WSL2.
