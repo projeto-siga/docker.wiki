@@ -218,6 +218,15 @@ http://[endereço IP]/siga
 
 Lembre-se que o usuário é  **ZZ99999**  e a senha é  **Password1**.
 
+Para aceesar o mysql do docker será necessário, instalar o client:
+```
+sudo yum install mysql-client
+```
+Para acessar o mysql, basta utilizar o comando:
+```
+mysql -u root -h 127.0.0.1 -p
+```
+
 ## Customizando o SIGADOC
 
 Primeiramente baixe o arquivo standalone.xml no diretório /sigadoc/siga_conf
