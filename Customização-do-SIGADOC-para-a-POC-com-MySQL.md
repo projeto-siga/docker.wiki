@@ -59,7 +59,11 @@ Após incluir o orgão acima, é necessário que você configure as permissões 
 Ao pensar em permissões é uma boa prática, montar e discutir com as pessoas as permissões, grupos de usuário antes de começar a criar as permissões no sistema.
 ## Padrão do Acesso aos documentos
 
-Por padrão o acesso aos documentos são públicos, porém caso o órgão queira é possível mudar para Limitado ao Órgão, para isso no arquivo standalone.xml a variável de ambiente <property name="siga.doc.acesso.limitado" value="false"/>, substituir o false por true.
+Por padrão o acesso aos documentos são públicos, porém caso o órgão queira é possível mudar para Limitado ao Órgão, para isso no arquivo standalone.xml a variável de ambiente:
+```
+<property name="siga.doc.acesso.limitado" value="false"/>
+```
+Substituir o false por true.
 
 ## Limpando o Marcador
 
