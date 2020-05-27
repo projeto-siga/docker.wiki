@@ -1,6 +1,6 @@
 # Fazendo uma POC com o Sigadoc MySQL!
 
-**Data da Criação/Alteração deste Documento:**  11/05/2020 **branch:**  nato_jflow
+**Data da Criação/Alteração deste Documento:**  27/05/2020 **branch:**  nato_jflow
 
 O objetivo deste documento é servir como um passo a passo para todos que quiserem ver como funciona e não precisar ter o trabalho de ficar buscando em outras fontes como fazer, este WIKI é focado na infra estrutura para criar um ambiente operacional.
 
@@ -399,6 +399,15 @@ Vá em SIGA > Ferramentas > Cadastro de Modelos Em edição de Modelo: Geral, in
 ```
 
 O caminho do brasão pode ser uma URL pois ainda é uma POC. Em tituloGeral coloque o nome Em subtituloGeral este campo pode ficar em branco.
+
+Para alterar também nos relatórios, deve editar o arquivo standalone.xml, incluindo as seguintes variaveis:
+```
+<property name="siga.relat.titulo" value="<<Título de desejar>>"/>
+<property name="siga.relat.subtitulo" value="<<Subtítulo de desejar>>"/>
+<property name="siga.relat.brasao" value="http://localhost:8080/sigaex/imagens/brasao.png"/>
+```
+
+Caso queira utilizar uma imagem que já está no SIGADOC siga o exemplo acima quando estiver dentro do docker, caso esteja em outro lugar, coloque a referência.
 
 (*) É possível ao invés de modelo geral colocar no orgão que você criou.
 
