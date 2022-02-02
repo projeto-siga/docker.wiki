@@ -51,6 +51,9 @@ O conteúdo do siga.conf deve ser parecido com isso:
     </Proxy>
 
     ProxyPass         / http://siga.nomedominio.uf.gov.br:8080/siga
+    ProxyPass         /sigaex https://siga.nomedominio.uf.gov.br:8080/sigaex
+    ProxyPass         /sigawf https://siga.nomedominio.uf.gov.br:8080/sigawf
+    ProxyPass         /ckeditor https://siga.nomedominio.uf.gov.br:8080/ckeditor
 
     <Location /siga>
         ProxyPass        http://localhost:8080/siga connectiontimeout=5 timeout=300
